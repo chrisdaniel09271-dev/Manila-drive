@@ -1,24 +1,26 @@
 {
- "name": "City Drive",
- "short_name": "City Drive",
- "start_url": "./",
- "scope": "./",
- "display": "fullscreen",
- "orientation": "landscape",
- "background_color": "#141a22",
- "theme_color": "#141a22",
- "icons": [
-  {
-   "src": "icon-192.png",
-   "sizes": "192x192",
-   "type": "image/png",
-   "purpose": "any maskable"
-  },
-  {
-   "src": "icon-512.png",
-   "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "any maskable"
-  }
- ]
+  "id": "./",
+  "name": "City Drive",
+  "short_name": "City Drive",
+  "description": "A 3D first-person city driving game.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#141a22",
+  "theme_color": "#141a22",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
